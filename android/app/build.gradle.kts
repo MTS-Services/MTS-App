@@ -42,3 +42,40 @@ android {
 flutter {
     source = "../.."
 }
+
+
+tasks.named("preBuild") {
+}
+
+
+tasks.named("preBuild") {
+}
+
+
+tasks.named("preBuild") {
+}
+
+
+tasks.named("preBuild") {
+}
+
+
+tasks.named("preBuild") {
+}
+
+
+tasks.named("preBuild") {
+}
+
+
+tasks.named("preBuild") {
+}
+
+
+tasks.named("preBuild") {
+}
+
+
+tasks.named("preBuild") {
+}
+
